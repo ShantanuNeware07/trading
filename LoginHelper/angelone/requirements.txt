@@ -1,0 +1,26 @@
+# Angel One Trading API - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+requests>=2.28.0           # HTTP client for API calls
+pyotp>=2.8.0              # One-Time Password generation (TOTP/HOTP)
+six>=1.16.0               # Python 2/3 compatibility layer
+
+# Logging and configuration
+logzero>=1.7.0            # Easy logging setup
+python-dotenv>=0.20.0     # Environment variable management
+
+# Optional dependencies for extended functionality
+# Uncomment if needed:
+
+# pandas>=1.5.0            # Data analysis and manipulation
+# numpy>=1.23.0            # Numerical computing
+# pytz>=2022.7             # Timezone support
+# urllib3>=1.26.0          # Advanced HTTP client (included in requests)
+
+# Development dependencies
+# pytest>=7.0.0            # Testing framework
+# pytest-cov>=3.0.0        # Code coverage for tests
+# black>=22.0.0            # Code formatter
+# flake8>=4.0.0            # Code linter
+# mypy>=0.990              # Type checker
